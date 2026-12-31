@@ -1,8 +1,12 @@
-# The Structure of Theories: Empirical Knowledge and Theoretical Construction
+---
+number-sections: false
+---
 
-## The Nature of a Theory
+# The Structure of Theories: Empirical Knowledge and Theoretical Construction {.unnumbered}
 
-### From empirical observations to theoretical structures
+## 1. The Nature of a Theory
+
+### 1.1. From empirical observations to theoretical structures
 
 Our empirical access to reality is remarkably limited compared with the scope of the explanations we construct. We observe particular objects, events, properties, and relationships under particular circumstances. We rarely observe the complete history of a phenomenon, the entirety of its underlying mechanisms, or all the relationships connecting it to other phenomena.
 
@@ -12,7 +16,7 @@ A theory can therefore be understood as an **empirically constrained conceptual 
 
 Under this interpretation, scientific theorizing is not fundamentally different from a familiar form of everyday reasoning. Its distinctiveness lies primarily in the systematic use of mathematical representations, experimental methods, empirical constraints, and procedures of evaluation.
 
-### Theory as the completion of an incomplete map
+### 1.2. Theory as the completion of an incomplete map
 
 Consider a geographical territory of which we have observed only a small number of locations. We know that certain towns exist and perhaps know their geographical positions. However, we have incomplete information about the territory between them.
 
@@ -32,7 +36,7 @@ A theory can be understood analogously. The observed locations represent empiric
 
 An empirical discovery may establish the existence of a particular location without establishing the existence of any of the roads subsequently drawn around it.
 
-## Theoretical Construction in Everyday Reasoning
+## 2. Theoretical Construction in Everyday Reasoning
 
 Suppose two individuals independently submit nearly identical solutions to a mathematical problem. Several explanations are immediately conceivable. One individual may have copied from the other. Both may have consulted a common source. Alternatively, both may have independently arrived at the same solution.
 
@@ -48,9 +52,9 @@ Establishing that a scientific community abandoned one theory and adopted anothe
 
 Everyday reasoning is filled with constructions of this kind. Through them, we transform relatively sparse observations into extensive accounts of reality, often without explicitly distinguishing their empirical and theoretical constituents.
 
-## The Underdetermination of Theories
+## 3. The Underdetermination of Theories
 
-### Theory construction as a constraint satisfaction problem
+### 3.1. Theory construction as a constraint satisfaction problem
 
 The construction of a theory can be interpreted as a generalized constraint satisfaction problem.
 
@@ -64,7 +68,7 @@ This distinction is fundamental. Empirical observations can constrain a theoreti
 
 Moreover, alternative theories need not differ merely in their numerical parameters. They may possess fundamentally different conceptual and ontological structures.
 
-### Theoretical degrees of freedom
+### 3.2. Theoretical degrees of freedom
 
 A theory possesses degrees of freedom in the sense that some of its constituents can be modified without contradicting the available empirical evidence.
 
@@ -80,9 +84,9 @@ Identifying these degrees of freedom is essential for understanding the epistemo
 
 A particularly important exercise is to construct alternative explanations while holding the empirical observations fixed. Doing so makes visible those aspects of the accepted explanation that are supplied by theoretical reasoning rather than uniquely determined by experience.
 
-## The Function of Scientific Theories
+## 4. The Function of Scientific Theories
 
-### Theories as instruments of reasoning and prediction
+### 4.1. Theories as instruments of reasoning and prediction
 
 Theoretical construction is not inherently problematic. On the contrary, its flexibility is one of the principal sources of its usefulness.
 
@@ -92,7 +96,7 @@ From a pragmatic perspective, the construction of theories is an efficient way o
 
 For these purposes, it is not always necessary to establish that every theoretical constituent corresponds precisely to reality. A model may perform its intended function remarkably well despite considerable uncertainty surrounding its internal representation.
 
-### Predictive success and ontological interpretation
+### 4.2. Predictive success and ontological interpretation
 
 The success of a theory as an instrument of prediction must nevertheless be distinguished from the establishment of its ontological content.
 
@@ -104,7 +108,7 @@ A theory's empirical success provides evidence relevant to its evaluation. Howev
 
 The distinction between predictive adequacy and ontological accuracy is therefore indispensable.
 
-## The Epistemological Stratification of Theories
+## 5. The Epistemological Stratification of Theories
 
 Scientific theories should not be regarded as epistemologically homogeneous structures.
 
@@ -124,7 +128,7 @@ We should therefore distinguish between:
 
 These categories form a useful framework for analyzing theories without requiring their wholesale acceptance or rejection.
 
-## Practical Metaphysics
+## 6. Practical Metaphysics
 
 The preceding analysis suggests a broader interpretation of metaphysics.
 
@@ -138,7 +142,7 @@ On this view, the relationship between empirical knowledge and metaphysics is pa
 
 This does not imply that all theoretical commitments are equally speculative. It means that their epistemological status must be assessed individually, rather than inferred merely from their membership in an accepted scientific theory.
 
-## Conclusion
+## 7. Conclusion
 
 Theories are indispensable instruments through which human beings extend their reasoning beyond the limited fragments of reality accessible to empirical investigation.
 
