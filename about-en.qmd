@@ -1,7 +1,8 @@
 ---
-title: "About"
 number-sections: false
 ---
+
+# About {.unnumbered}
 
 The author holds a Ph.D. in engineering and has a particular interest in the role of mathematics and formal theories in scientific reasoning and explanation.
 
