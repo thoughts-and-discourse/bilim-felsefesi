@@ -4,6 +4,7 @@ These instructions apply throughout this repository. The repository is a bilingu
 
 ## 1. Mandatory Git safety and approval
 
+
 - NEVER commit, push, or merge directly into `main`. NEVER merge a pull request into `main`, enable auto-merge, or otherwise integrate changes into the production branch on behalf of an AI agent.
 - Only the human repository owner may review, approve, and perform the final merge into `main`. An approved editorial task authorizes work on a separate branch, not integration or publication.
 - For every new editorial task, start from the latest `main` and create a descriptive task branch, e.g. `editorial/clarify-causal-explanations`. When continuing an existing task, work only on its designated branch.
