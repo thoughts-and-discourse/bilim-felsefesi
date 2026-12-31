@@ -3,19 +3,17 @@ title: "About"
 number-sections: false
 ---
 
-The author of this website holds a Ph.D. in engineering and focuses particularly on the functional role of mathematics and formal theories in scientific thought.
+The author holds a Ph.D. in engineering and has a particular interest in the role of mathematics and formal theories in scientific reasoning and explanation.
 
 ## Philosophical Influences
 
-The author’s thoughts are influenced by both classical Islamic thought and Western philosophy. In particular:
+The author's thinking draws on both classical Islamic thought and Western philosophy. Notable influences include:
 
-- **Imam al-Ghazālī**’s approach to critical reasoning and epistemology,
+- **Imam al-Ghazālī**, particularly his reflections on the relationship between faith and science.
 
 - **Bediüzzaman Said Nursî**’s efforts to establish a relationship between faith and science,
 
-- In the West, especially the empiricist philosophers’ knowledge- and observation-centered approaches, as well as the Logical Empiricists’ attempts to clarify the linguistic and logical structure of scientific statements,
-
-stand out as key sources of inspiration.
+- Western empiricism, with its emphasis on observation and experience as sources of knowledge, and logical empiricism, with its focus on the logical and linguistic structure of scientific theories.
 
 
 ### Contact
