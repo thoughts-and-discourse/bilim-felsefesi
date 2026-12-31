@@ -5,6 +5,7 @@ Note that independent of journal modes, sqlite is always guarantees serializable
 Journal modes is about how fast they work, backward compatibility and working environment.
 
 
+
 Sqlite has two journal modes
 
 - The older "rollback mode" 
