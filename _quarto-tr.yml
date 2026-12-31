@@ -5,7 +5,7 @@ book:
   navbar:
     background: primary
     left:
-      - text: "Yazar hakkinda"
+      - text: "Yazar Hakkında"
         href: about-tr.html
     right:
       - text: "English"
@@ -16,22 +16,4 @@ book:
   chapters:
     - index.qmd
     - about-tr.qmd
-    - part: "Matematik"
-      chapters:
-        - course-contents/sql-why-learn-used-in-other-places-tr.md
-    - part: "İstatistik"
-      chapters:
-        - course-contents/databases-intro-tr.qmd
-        - course-contents/database-models-tr.qmd
-
-    - part: "Nedensellik"
-      chapters:
-        - course-contents/er-model-tr.qmd
-        - course-contents/er-model-mermaid-diagrams-tr.qmd
-
-    - references-tr.qmd
-
-
-
-
-
+    - course-contents/theory-1-tr.md
