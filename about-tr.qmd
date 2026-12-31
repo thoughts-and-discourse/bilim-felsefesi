@@ -1,6 +1,8 @@
 ---
-title: "Yazar Hakkinda"
+number-sections: false
 ---
+
+# Yazar Hakkında {.unnumbered}
 
 Yazar, mühendislik alanında doktora derecesine sahiptir ve özellikle matematiğin ve formal teorilerin bilimsel düşünce üzerindeki islevsel rolüne odaklanmaktadır. 
 
