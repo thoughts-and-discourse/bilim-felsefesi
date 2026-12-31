@@ -28,4 +28,7 @@ book:
       chapters:
         - course-contents/er-model-en.qmd
         - course-contents/er-model-mermaid-diagrams-en.qmd
+    - part: "Philosophy of Science"
+      chapters:
+        - course-contents/theory-1-en.md
     - references-en.qmd
