@@ -9,6 +9,12 @@
 :::
 
 ::: {.content-visible when-profile="en"}
+# Articles {.unnumbered}
+
+- **[The Structure of Theories: Empirical Knowledge and Theoretical Construction](course-contents/theory-1-en.md)**
+
+  Empirical knowledge, theoretical construction and underdetermination.
+
 # Content  {.numbered} 
 
 This site aims to create an interdisciplinary space of thought that brings together philosophy of science and mathematical reasoning. It is important that the content maintains a certain academic standard while also being accessible to a broad audience.
@@ -27,6 +33,12 @@ This site will feature discussions on
 
 
 ::: {.content-visible when-profile="tr"}
+# Yazılar {.unnumbered}
+
+- **[Teorilerin Yapısı: Ampirik Bilgi ve Teorik İnşa](course-contents/theory-1-tr.md)**
+
+  Ampirik bilgi, teorik inşa ve teorilerin eksik belirlenimi.
+
 # İçerik  {.numbered} 
 
 Bu site, bilimin doğası ve matematiksel düşünceyi bir araya getiren disiplinler arası bir düşünce alanı oluşturmayı amaçlamaktadır. İçeriklerin, hem belli bir akademik seviyeyi korumasi, hem de geniş bir kitle tarafından anlaşılabilir nitelikte bulunması önemlidir.
